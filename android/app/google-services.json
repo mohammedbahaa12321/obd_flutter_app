@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "725290383793",
+    "project_id": "obd-car-app-35a12",
+    "storage_bucket": "obd-car-app-35a12.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725290383793:android:a5894bce9a814406e02590",
+        "android_client_info": {
+          "package_name": "com.example.obd_flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGWcpL-bNhRPKhcRSemU-sAaTOIdq4HpE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
